@@ -19,7 +19,7 @@ This script allows you to modify the money value in RPG save files for the game 
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/yourusername/the-genesis-order-money-cheat.git
+   git clone https://github.com/nat236919/the-genesis-order-money-cheat.git
    cd the-genesis-order-money-cheat
    ```
 
